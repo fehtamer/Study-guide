@@ -1,0 +1,6 @@
+{
+  "name": "StudyQuest",
+  "description": "Gamified study and daily habit tracking RPG with AI-powered PDF study guides, quizzes, focus timer, and rewards shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
